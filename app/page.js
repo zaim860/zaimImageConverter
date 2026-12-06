@@ -238,7 +238,7 @@ export default function Home() {
       )}
 
       <footer className="foot">
-        Works with PNG, JPG, WebP, GIF, BMP, SVG and anything else your browser can open.
+       Zaim.
       </footer>
     </main>
   );
